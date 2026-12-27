@@ -17,7 +17,7 @@
         },
         "BOT_TOKEN": {
             "description": "Get Bot API Token from @BotFather",
-            "value": ""
+            "value": "9111343920:AAHGRu6KK7lo5vVnFI4hMM-4oQa1VfGPoZg"
         },
         "PROJECT_NAME": {
             "description": "Project of what you desire",
